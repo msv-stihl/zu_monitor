@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "113579",
-      "os_number": "113579",
-      "name": "ZU - AR CONDICIONADO - VAZAMENTO",
-      "location": "ACO-15.014 - 30000122 - PORTARIA 2",
-      "team": "REFRIGERAÇÃO",
-      "technician": "EDER EVALDT DA SILVA",
-      "opened_at": "2026-11-30T15:24:07.530000-03:00"
-    }
-  ]
+  "incidents": []
 }
