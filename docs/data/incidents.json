@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "113567",
-      "os_number": "113567",
-      "name": "ZU - FALTA DE ÁGUA",
-      "location": "P16 - SABRES",
-      "team": "CIVIL",
-      "technician": "ALEXANDRE LOPES MAGALHAES",
-      "opened_at": "2026-11-30T13:35:27.447000-03:00"
-    }
-  ]
+  "incidents": []
 }
