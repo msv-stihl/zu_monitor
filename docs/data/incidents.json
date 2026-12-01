@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116183",
-      "os_number": "116183",
-      "name": "ZU - EXAUSTOR - MANUTENÇÃO",
-      "location": "P50 - NOVO MOTORES",
-      "team": "UTILIDADES",
-      "technician": "RENATO LESKE ERT",
-      "opened_at": "2026-12-01T13:47:51.687000-03:00"
-    }
-  ]
+  "incidents": []
 }
