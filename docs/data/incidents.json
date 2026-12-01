@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116162",
-      "os_number": "116162",
-      "name": "ZU - DESENTUPIMENTO VASO",
-      "location": "BOX 002 - BAN034 - SABRES M",
-      "team": "CIVIL",
-      "technician": "LEONARDO DIAS BRAGA",
-      "opened_at": "2026-12-01T08:35:20.753000-03:00"
-    }
-  ]
+  "incidents": []
 }
