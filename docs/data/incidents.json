@@ -1,15 +1,6 @@
 {
   "incidents": [
     {
-      "id": "116279",
-      "os_number": "116279",
-      "name": "ZU - DESENTUPIMENTO MICTÓRIO",
-      "location": "MCT 003 - BAN092 - RH M",
-      "team": "CIVIL",
-      "technician": "LEONARDO DIAS BRAGA",
-      "opened_at": "2026-12-04T10:16:11.987000-03:00"
-    },
-    {
       "id": "116288",
       "os_number": "116288",
       "name": "ZU - PORTA SECCIONAL - VERIFICAÇÃO",
