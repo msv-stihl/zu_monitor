@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116368",
-      "os_number": "116368",
-      "name": "ZU - FALTA DE ÁGUA",
-      "location": "BAN125 - VESTIARIO RESTAURANTE - M",
-      "team": "CIVIL",
-      "technician": "PIERRE ALEXANDER VIDAL MACHADO",
-      "opened_at": "2026-12-09T15:35:23.020000-03:00"
-    }
-  ]
+  "incidents": []
 }
