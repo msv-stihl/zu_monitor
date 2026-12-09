@@ -17,24 +17,6 @@
       "team": "CIVIL",
       "technician": "ALEXANDRE LOPES MAGALHAES",
       "opened_at": "2026-12-09T09:38:12.110000-03:00"
-    },
-    {
-      "id": "116354",
-      "os_number": "116354",
-      "name": "ZU - REPOSIÇÃO MATERIAIS",
-      "location": "BEB-31.002 - 30004491 - BRUNIMENTO",
-      "team": "LIMPEZA CONVENCIONAL",
-      "technician": "LIDERANÇAS - LIMPEZA CONVENCIONAL",
-      "opened_at": "2026-12-09T09:42:16.853000-03:00"
-    },
-    {
-      "id": "116355",
-      "os_number": "116355",
-      "name": "ZU - ELEVADOR - VERIFICAÇÃO",
-      "location": "P43 - CENTRO DE DISTRIBUIÇÃO",
-      "team": "ELÉTRICA",
-      "technician": "CLEOTON BRUNO LIMA GONÇALVES",
-      "opened_at": "2026-12-09T10:01:10.910000-03:00"
     }
   ]
 }
