@@ -1,15 +1,6 @@
 {
   "incidents": [
     {
-      "id": "116373",
-      "os_number": "116373",
-      "name": "ZU - TOMADA - SEM ENERGIA",
-      "location": "COZINHA",
-      "team": "ELÉTRICA",
-      "technician": "IZAQUIEL BITELO",
-      "opened_at": "2026-12-10T08:02:45.983000-03:00"
-    },
-    {
       "id": "116374",
       "os_number": "116374",
       "name": "ZU - FALTA DE ENERGIA - ADMINISTRATIVO",
