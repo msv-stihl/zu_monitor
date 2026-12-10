@@ -1,15 +1,6 @@
 {
   "incidents": [
     {
-      "id": "116372",
-      "os_number": "116372",
-      "name": "ZU - BEBEDOURO - MANUTENÇÃO",
-      "location": "BEB-28.006 - 30004509 - CROMO II",
-      "team": "REFRIGERAÇÃO",
-      "technician": "ARTHUR GABRIEL FERREIRA CADORE",
-      "opened_at": "2026-12-10T07:56:43.050000-03:00"
-    },
-    {
       "id": "116373",
       "os_number": "116373",
       "name": "ZU - TOMADA - SEM ENERGIA",
@@ -17,6 +8,15 @@
       "team": "ELÉTRICA",
       "technician": "IZAQUIEL BITELO",
       "opened_at": "2026-12-10T08:02:45.983000-03:00"
+    },
+    {
+      "id": "116374",
+      "os_number": "116374",
+      "name": "ZU - FALTA DE ENERGIA - ADMINISTRATIVO",
+      "location": "DATA CENTER",
+      "team": "ELÉTRICA",
+      "technician": "ADELAR FERNANDES DE ALMEIDA",
+      "opened_at": "2026-12-10T08:11:27.610000-03:00"
     }
   ]
 }
