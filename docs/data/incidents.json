@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116409",
-      "os_number": "116409",
-      "name": "ZU - DESENTUPIMENTO VASO",
-      "location": "BOX 004 - BAN049 - CENTRAL DE SERVIÇOS M",
-      "team": "CIVIL",
-      "technician": "RAFAEL LUIS GOMES PEREIRA",
-      "opened_at": "2026-12-10T16:49:46.167000-03:00"
-    }
-  ]
+  "incidents": []
 }
