@@ -8,6 +8,15 @@
       "team": "ELÉTRICA",
       "technician": "LUIS ALEJANDRO BITTAR BRITO",
       "opened_at": "2026-12-11T14:23:23.370000-03:00"
+    },
+    {
+      "id": "116438",
+      "os_number": "116438",
+      "name": "ZU - REPOSIÇÃO MATERIAIS",
+      "location": "UMG - USINAGEM DE MAGNÉSIO",
+      "team": "LIMPEZA CONVENCIONAL",
+      "technician": "LIDERANÇAS - LIMPEZA CONVENCIONAL",
+      "opened_at": "2026-12-11T14:34:56.523000-03:00"
     }
   ]
 }
