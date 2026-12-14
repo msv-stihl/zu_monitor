@@ -8,6 +8,15 @@
       "team": "CIVIL",
       "technician": "RAFAEL LUIS GOMES PEREIRA",
       "opened_at": "2026-12-14T09:46:37.643000-03:00"
+    },
+    {
+      "id": "116459",
+      "os_number": "116459",
+      "name": "ZU - REPOSIÇÃO MATERIAIS",
+      "location": "ZCR - PORAO CROMO III",
+      "team": "LIMPEZA CONVENCIONAL",
+      "technician": "LIDERANÇAS - LIMPEZA CONVENCIONAL",
+      "opened_at": "2026-12-14T09:56:08.687000-03:00"
     }
   ]
 }
