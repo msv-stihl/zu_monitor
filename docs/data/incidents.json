@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116447",
-      "os_number": "116447",
-      "name": "ZU - AR CONDICIONADO - VAZAMENTO",
-      "location": "ACO-03.010 - 30004866 - MONITORAMENTO ASM",
-      "team": "REFRIGERAÇÃO",
-      "technician": "VALDIR LORENA DOS SANTOS",
-      "opened_at": "2026-12-14T08:08:37.677000-03:00"
-    }
-  ]
+  "incidents": []
 }
