@@ -8,6 +8,15 @@
       "team": "REFRIGERAÇÃO",
       "technician": "ARTHUR GABRIEL FERREIRA CADORE",
       "opened_at": "2026-12-14T07:48:01.500000-03:00"
+    },
+    {
+      "id": "116446",
+      "os_number": "116446",
+      "name": "ZU - LIMPEZA - PISO",
+      "location": "P56 - VESTIÁRIOS / AMBULATÓRIO",
+      "team": "LIMPEZA CONVENCIONAL",
+      "technician": "LIDERANÇAS - LIMPEZA CONVENCIONAL",
+      "opened_at": "2026-12-14T07:53:52.353000-03:00"
     }
   ]
 }
