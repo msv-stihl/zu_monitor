@@ -1,15 +1,6 @@
 {
   "incidents": [
     {
-      "id": "116476",
-      "os_number": "116476",
-      "name": "ZU - TOMADA - SEM ENERGIA",
-      "location": "P50 - NOVO MOTORES",
-      "team": "ELÉTRICA",
-      "technician": "IZAQUIEL BITELO",
-      "opened_at": "2026-12-14T16:42:01.110000-03:00"
-    },
-    {
       "id": "116477",
       "os_number": "116477",
       "name": "ZU - AR CONDICIONADO - VAZAMENTO",
