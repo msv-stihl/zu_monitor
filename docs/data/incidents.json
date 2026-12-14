@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116477",
-      "os_number": "116477",
-      "name": "ZU - AR CONDICIONADO - VAZAMENTO",
-      "location": "ACO-11.031 - 30000890 - LABORATÓRIO ELETRÔNICA",
-      "team": "REFRIGERAÇÃO",
-      "technician": "LUIS ALEJANDRO BITTAR BRITO",
-      "opened_at": "2026-12-14T16:46:45.700000-03:00"
-    }
-  ]
+  "incidents": []
 }
