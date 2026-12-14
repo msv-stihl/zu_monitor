@@ -17,6 +17,15 @@
       "team": "LIMPEZA CONVENCIONAL",
       "technician": "LIDERANÇAS - LIMPEZA CONVENCIONAL",
       "opened_at": "2026-12-14T09:56:08.687000-03:00"
+    },
+    {
+      "id": "116460",
+      "os_number": "116460",
+      "name": "ZU - RECOLHIMENTO RESÍDUOS SALA",
+      "location": "TRF",
+      "team": "LIMPEZA CONVENCIONAL",
+      "technician": "LIDERANÇAS - LIMPEZA CONVENCIONAL",
+      "opened_at": "2026-12-14T10:00:45.660000-03:00"
     }
   ]
 }
