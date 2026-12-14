@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116469",
-      "os_number": "116469",
-      "name": "ZU - VAZAMENTO DE ÁGUA ",
-      "location": "P26 - CENTRAL DE RESÍDUOS",
-      "team": "CIVIL",
-      "technician": "RAFAEL LUIS GOMES PEREIRA",
-      "opened_at": "2026-12-14T14:54:47.783000-03:00"
-    }
-  ]
+  "incidents": []
 }
