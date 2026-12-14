@@ -1,22 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116472",
-      "os_number": "116472",
-      "name": "ZU - BEBEDOURO - MANUTENÇÃO",
-      "location": "BEB-26.001 - 30004555 - CENTRAL DE RESÍDUOS",
-      "team": "REFRIGERAÇÃO",
-      "technician": "ARTHUR GABRIEL FERREIRA CADORE",
-      "opened_at": "2026-12-14T15:22:29.437000-03:00"
-    },
-    {
-      "id": "116472",
-      "os_number": "116472",
-      "name": "ZU - BEBEDOURO - MANUTENÇÃO",
-      "location": "BEB-26.001 - 30004555 - CENTRAL DE RESÍDUOS",
-      "team": "REFRIGERAÇÃO",
-      "technician": "MICK PATRICK DOS SANTOS",
-      "opened_at": "2026-12-14T15:22:29.437000-03:00"
-    }
-  ]
+  "incidents": []
 }
