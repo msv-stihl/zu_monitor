@@ -1,15 +1,6 @@
 {
   "incidents": [
     {
-      "id": "116445",
-      "os_number": "116445",
-      "name": "ZU - BEBEDOURO - MANUTENÇÃO",
-      "location": "BEB-56.005 - 30010201 - ÁREA DE CONVÍVIO",
-      "team": "REFRIGERAÇÃO",
-      "technician": "ARTHUR GABRIEL FERREIRA CADORE",
-      "opened_at": "2026-12-14T07:48:01.500000-03:00"
-    },
-    {
       "id": "116446",
       "os_number": "116446",
       "name": "ZU - LIMPEZA - PISO",
