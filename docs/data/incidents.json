@@ -1,15 +1,6 @@
 {
   "incidents": [
     {
-      "id": "116488",
-      "os_number": "116488",
-      "name": "ZU - AR CONDICIONADO - NÃO LIGA",
-      "location": "ACO-15.019 - 30005629 - EXPEDIÇÃO - ESCRITÓRIO",
-      "team": "REFRIGERAÇÃO",
-      "technician": "EDER EVALDT DA SILVA",
-      "opened_at": "2026-12-15T08:49:52.143000-03:00"
-    },
-    {
       "id": "116489",
       "os_number": "116489",
       "name": "ZU - BEBEDOURO - MANUTENÇÃO",
