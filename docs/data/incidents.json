@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116514",
-      "os_number": "116514",
-      "name": "ZU - PAINEL ELÉTRICO - MANUTENÇÃO",
-      "location": "SISTEMA DE DISTRIBUIÇÃO DE ENERGIA",
-      "team": "UTILIDADES",
-      "technician": "RODRIGO SCHILLING FINGER",
-      "opened_at": "2026-12-15T16:20:59.013000-03:00"
-    }
-  ]
+  "incidents": []
 }
