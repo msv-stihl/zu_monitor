@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116489",
-      "os_number": "116489",
-      "name": "ZU - BEBEDOURO - MANUTENÇÃO",
-      "location": "BEB-01.007 - 30004518 - MONTAGEM",
-      "team": "REFRIGERAÇÃO",
-      "technician": "ARTHUR GABRIEL FERREIRA CADORE",
-      "opened_at": "2026-12-15T08:57:57.490000-03:00"
-    }
-  ]
+  "incidents": []
 }
