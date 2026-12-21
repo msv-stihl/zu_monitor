@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116589",
-      "os_number": "116589",
-      "name": "ZU - HIDROSSANITÁRIA - VAZAMENTO",
-      "location": "BAN033 - ONE STIHL - F",
-      "team": "CIVIL",
-      "technician": "LEONARDO DIAS BRAGA",
-      "opened_at": "2026-12-21T14:06:32.807000-03:00"
-    }
-  ]
+  "incidents": []
 }
