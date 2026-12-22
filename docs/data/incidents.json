@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116601",
-      "os_number": "116601",
-      "name": "ZU - AR CONDICIONADO - NÃO LIGA",
-      "location": "ACO-31.030 - 30000827 - SALA ENGENHARIA PROCESSO CILINDROS",
-      "team": "REFRIGERAÇÃO",
-      "technician": "VALDIR LORENA DOS SANTOS",
-      "opened_at": "2026-12-22T11:39:51.623000-03:00"
-    }
-  ]
+  "incidents": []
 }
