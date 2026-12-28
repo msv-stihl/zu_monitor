@@ -8,6 +8,15 @@
       "team": "CIVIL",
       "technician": "LEONARDO DIAS BRAGA",
       "opened_at": "2026-12-28T15:09:49.287000-03:00"
+    },
+    {
+      "id": "116658",
+      "os_number": "116658",
+      "name": "ZU - BEBEDOURO - MANUTENÇÃO",
+      "location": "BEB-28.005 - 30004508 - FUNDIÇÃO DE ALUMÍNIO",
+      "team": "REFRIGERAÇÃO",
+      "technician": "ARTHUR GABRIEL FERREIRA CADORE",
+      "opened_at": "2026-12-28T16:21:29.133000-03:00"
     }
   ]
 }
