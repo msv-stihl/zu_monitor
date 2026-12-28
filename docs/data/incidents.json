@@ -17,6 +17,15 @@
       "team": "REFRIGERAÇÃO",
       "technician": "ARTHUR GABRIEL FERREIRA CADORE",
       "opened_at": "2026-12-28T16:21:29.133000-03:00"
+    },
+    {
+      "id": "116659",
+      "os_number": "116659",
+      "name": "ZU - BEBEDOURO - MANUTENÇÃO",
+      "location": "BEB-56.006 - 30010202 - 1º ANDAR - HALL",
+      "team": "REFRIGERAÇÃO",
+      "technician": "ARTHUR GABRIEL FERREIRA CADORE",
+      "opened_at": "2026-12-28T16:27:25.547000-03:00"
     }
   ]
 }
