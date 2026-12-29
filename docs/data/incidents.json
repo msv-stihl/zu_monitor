@@ -1,15 +1,6 @@
 {
   "incidents": [
     {
-      "id": "116670",
-      "os_number": "116670",
-      "name": "ZU - VAZAMENTO DE ÁGUA",
-      "location": "ZFR - PORAO DE MOLDES FERRAMENTARIA",
-      "team": "CIVIL",
-      "technician": "RAFAEL LUIS GOMES PEREIRA",
-      "opened_at": "2026-12-29T13:32:47.880000-03:00"
-    },
-    {
       "id": "116672",
       "os_number": "116672",
       "name": "ZU - HIDROSSANITÁRIA - VAZAMENTO",
