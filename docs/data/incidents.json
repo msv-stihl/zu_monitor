@@ -17,6 +17,15 @@
       "team": "CIVIL",
       "technician": "ALEXANDRE LOPES MAGALHAES",
       "opened_at": "2026-12-29T13:37:44.093000-03:00"
+    },
+    {
+      "id": "116673",
+      "os_number": "116673",
+      "name": "ZU - HIDROSSANITÁRIA - MANUTENÇÃO",
+      "location": "BAN066 - ENGENHARIA MANUTENÇAO - M",
+      "team": "CIVIL",
+      "technician": "RAFAEL LUIS GOMES PEREIRA",
+      "opened_at": "2026-12-29T13:43:35.580000-03:00"
     }
   ]
 }
