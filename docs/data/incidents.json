@@ -6,8 +6,17 @@
       "name": "ZU - VAZAMENTO DE ÁGUA",
       "location": "ZFR - PORAO DE MOLDES FERRAMENTARIA",
       "team": "CIVIL",
-      "technician": "",
+      "technician": "RAFAEL LUIS GOMES PEREIRA",
       "opened_at": "2026-12-29T13:32:47.880000-03:00"
+    },
+    {
+      "id": "116672",
+      "os_number": "116672",
+      "name": "ZU - HIDROSSANITÁRIA - VAZAMENTO",
+      "location": "BAN114 - MEZANINO LESTE - M",
+      "team": "CIVIL",
+      "technician": "ALEXANDRE LOPES MAGALHAES",
+      "opened_at": "2026-12-29T13:37:44.093000-03:00"
     }
   ]
 }
