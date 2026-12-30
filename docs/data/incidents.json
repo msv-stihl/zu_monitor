@@ -1,13 +1,3 @@
 {
-  "incidents": [
-    {
-      "id": "116677",
-      "os_number": "116677",
-      "name": "ZU - HIDROSSANITÁRIA - VAZAMENTO",
-      "location": "BOX 001 - BAN027 - PORTARIA 2 VIGILANTES",
-      "team": "CIVIL",
-      "technician": "LEONARDO DIAS BRAGA",
-      "opened_at": "2026-12-30T09:46:05.907000-03:00"
-    }
-  ]
+  "incidents": []
 }
